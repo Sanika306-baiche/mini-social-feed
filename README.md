@@ -2,20 +2,27 @@
 
 ## 📌 Project Description
 
-Mini Social Feed is a simple MERN Stack application where users can create posts by entering an image URL and a caption. The posts are stored in MongoDB and displayed in a feed.
+Mini Social Feed is a MERN Stack application that allows users to create posts by uploading an image and adding a caption. The backend uploads the image to ImageKit, receives a hosted image URL, stores the image URL and caption in MongoDB, and displays all posts in the feed.
 
 ---
 
-## 🚀 Features
-
-- Create a new post
-- Add an image URL
-- Add a caption
-- View all posts in the feed
-- REST API using Express.js
-- MongoDB database integration
-
+✨ Features
+Upload an image from your device
+Add a caption to the post
+Upload images using ImageKit
+Store post data in MongoDB
+Display all uploaded posts in a feed
+RESTful API built with Express.js
 ---
+
+⚙️ How It Works
+User selects an image and enters a caption.
+React sends the data to the Express backend.
+Multer processes the uploaded image.
+The backend uploads the image to ImageKit.
+ImageKit returns a public image URL.
+The backend stores the image URL and caption in MongoDB.
+The frontend fetches and displays all posts in the feed.
 
 ## 🛠️ Tech Stack
 
@@ -30,6 +37,7 @@ Mini Social Feed is a simple MERN Stack application where users can create posts
 - MongoDB
 - Mongoose
 - Multer 
+  ImageKit
 
 ---
 
